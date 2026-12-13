@@ -1,5 +1,5 @@
 <!--
-# Reading 1: Measuring and Developing Professional Competences in COMET - Felix Rauner (2021)
+# Reading 11: Measuring and Developing Professional Competences in COMET - Felix Rauner (2021)
 ## From Adaptation to Shaping Competence in TVET
 - Design instead of Adaptation: Empower learners to shape work and technology.
 - Novice–Expert Paradigm: Develop professional competence through increasingly complex tasks.
